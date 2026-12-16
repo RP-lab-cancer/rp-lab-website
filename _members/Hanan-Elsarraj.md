@@ -1,5 +1,5 @@
 ---
-name: Hanan Sataa Elsarraj, MD
+name: Hanan Sataa Elsarraj
 image: images/members/Hanah_Elsarraj.jpg
 role: collaborator
 affiliation: Physician, Anatomic Pathology & Clinical Pathology
@@ -11,5 +11,6 @@ links:
 ---
 
 **BIO**
-Dr. Hanan Sataa Elsarraj, MD PhD, is a board-certified pathologist at Loyola Medicine and an Assistant Professor of Pathology at Loyola University Chicago Stritch School of Medicine. She specializes in anatomic pathology, clinical pathology, and cytopathology.
+
+Dr. Hanan Sataa Elsarraj, MD, MA, PhD, is a board-certified pathologist at Loyola Medicine and an Assistant Professor of Pathology at Loyola University Chicago Stritch School of Medicine. She specializes in anatomic pathology, clinical pathology, and cytopathology.
 Dr. Elsarraj earned her medical degree from the University of Tripoli Faculty of Medicine and completed her pathology residency and cytopathology fellowship at the University of Kansas Medical Center, where she also conducted postdoctoral research. Her academic and clinical interests focus on breast cancer biology, ductal carcinoma in situ (DCIS) progression, and molecular pathology diagnostics.
