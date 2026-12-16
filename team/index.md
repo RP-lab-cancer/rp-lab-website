@@ -16,11 +16,20 @@ nav:
 {% include list.html data="members" component="portrait" filter="role == 'master'" %} 
 {% include list.html data="members" component="portrait" filter="role == 'undergrad'" %}
 
+
 {% include section.html %} 
 
 ## Patient Advocate Partners
 
 {% include list.html data="members" component="portrait" filter="role == 'patient-advocate'" %}
+
+
+{% include section.html %} 
+
+## Collaborators
+
+{% include list.html data="members" component="portrait" filter="role == 'collaborator'" %}
+
 
 {% include section.html background="images/main/background.jpg" dark=true %}
 <div style="text-align: center;">
