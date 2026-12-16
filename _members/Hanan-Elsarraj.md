@@ -1,6 +1,6 @@
 ---
 name: Hanan Sataa Elsarraj, MD
-image: images/members/Hanah_Elsarraj.avif
+image: images/members/Hanah_Elsarraj.jpg
 role: collaborator
 affiliation: Physician, Anatomic Pathology & Clinical Pathology
 aliases:
