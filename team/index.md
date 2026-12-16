@@ -44,6 +44,7 @@ nav:
 
 {% include figure.html image="images/people/ice_bucket.jpg" %}
 {% include figure.html image="images/people/PXL_20261010_215659747.jpg" %}
+{% include figure.html image="images/people/PXL_20261030_161131305.MP.jpg" %}
 
 {% endcapture %}
 
