@@ -6,7 +6,7 @@ affiliation: Patient advocate, Pink Divas & Gents Breast Cancer Organization
 aliases:
   - Moreland
 links:
-  home-page: www.pinkdivasandgents.org
+  home-page: https://www.pinkdivasandgents.org
   facebook: people/Pink-Divas-Gents-Breast-Cancer-Org/100070116413338/
   instagram: pinkdivasandgents/
 ---
